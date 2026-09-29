@@ -1,0 +1,12 @@
+{
+  "id": "707cb3abbb7a",
+  "passed": true,
+  "executedTests": 4,
+  "commands": ["node --experimental-vm-modules --test tests/runtime-ticket-update.test.mjs"],
+  "checks": [
+    {"name":"stale P2025 guard", "passed":true, "detail":"Actual updateTicketAction maps known conflict before audit or notification; counters remained zero."},
+    {"name":"accepted scoped update", "passed":true, "detail":"Actual updateTicketAction received committed DTO, asserted organization and updatedAt predicate, and wrote one audit with no unchanged-status notification."},
+    {"name":"inaccessible and persistence failures", "passed":true, "detail":"Actual action rejected inaccessible ticket before update and rethrew an unrelated persistence error unchanged with no side effects."}
+  ],
+  "limits": ["Runtime uses explicit framework and persistence doubles; Vitest, live database, HTTP, full typecheck, transaction isolation, and deployed connector timestamp precision were not exercised."]
+}
