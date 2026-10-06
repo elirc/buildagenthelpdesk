@@ -24,7 +24,7 @@ Plus #1 (CI, PR template, CONTRIBUTING) and #2 (a dedicated Postgres port).
 
 Test count went from **12 to 288**. Every PR passed CI before merge.
 
-Reading the PRs in merge order is the intended way to use this repository: the reasoning behind each decision is in the commit bodies and PR descriptions, not just in the diff.
+Reading the PRs in merge order is the intended way to use this material. The PR numbers above live in the canonical repository, **elirc/3buildagenthelpdesk** — this repo is a one-commit workspace snapshot and has no PR history of its own.
 
 ## How these differ from `docs/`
 
